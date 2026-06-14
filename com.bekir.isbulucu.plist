@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.bekir.isbulucu</string>
+
+    <!-- ÇALIŞTIRILACAK KOMUT: run.sh'ın TAM yolunu kendi konumuna göre düzelt -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/bekirbozoklar/Desktop/is-phd-bulucu/run.sh</string>
+    </array>
+
+    <!-- Her 6 saatte bir (21600 saniye) çalışır -->
+    <key>StartInterval</key>
+    <integer>21600</integer>
+
+    <!-- Giriş yapıldığında bir kez çalıştırma (önce elle test et, sonra true yapabilirsin) -->
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>StandardOutPath</key>
+    <string>/Users/bekirbozoklar/Desktop/is-phd-bulucu/data/launchd.out.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/bekirbozoklar/Desktop/is-phd-bulucu/data/launchd.err.log</string>
+</dict>
+</plist>

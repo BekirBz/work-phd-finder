@@ -1,0 +1,11 @@
+# SIRLAR — asla yüklenmesin (Gmail şifresi + Gemini anahtarı burada)
+config.py
+
+# Çalışma verisi / loglar / önizlemeler
+data/
+onizleme.html
+haftalik_onizleme.html
+
+# Python
+__pycache__/
+*.pyc
